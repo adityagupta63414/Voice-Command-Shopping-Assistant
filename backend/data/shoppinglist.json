@@ -1,0 +1,32 @@
+[
+  {
+    "name": "banana",
+    "quantity": 2,
+    "category": "Produce"
+  },
+  {
+    "name": "apple",
+    "quantity": 1,
+    "category": "Produce"
+  },
+  {
+    "name": "3 blackberry",
+    "quantity": 3,
+    "category": "Other"
+  },
+  {
+    "name": "blackberry",
+    "quantity": 6,
+    "category": "Other"
+  },
+  {
+    "name": "milk",
+    "quantity": 3,
+    "category": "Dairy"
+  },
+  {
+    "name": "chips",
+    "quantity": 1,
+    "category": "Snacks"
+  }
+]
